@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // section A
+        // first task
+        let age =100;
+        if( age<=12) {
+            console.log("You are a child")
+        }
+        else if(age<=19){
+            console.log("You are a teenager")
+        }
+        else{
+            console.log("You are an adult")
+        }
+        //  second task
+        let number = 1;
+        if(number %2 == 0){
+            console.log("Even number");
+        }
+        else{
+            console.log("Odd number")
+        }
+
+        // third task
+        let score =prompt("Enter score");
+        let Score = score;0
+
+        if (Score >=50){
+            console.log("Pass")
+        }
+        else {
+            console.log("Fail")
+        }
+        
+
+
+        // section B
+        // task4
+        let _score =89;
+        if(_score >=80){
+            console.log("Grade A");
+        }
+        else if(_score >=70){
+            console.log("Grade B")
+        }
+        else if(_score >=60){
+            console.log("Grade C")
+        }
+        else if(_score >=50){
+            console.log("Grade D")
+        }
+        else{
+            console.log("Grade F")
+        }
+
+
+        // Task5
+        let correctUsername ="admin";
+        let correctPassword ="1234"
+
+        let username = prompt("Enter Username:");
+        let password =prompt("Enter Password:");
+
+        if (username ===correctUsername && correctPassword === password){
+            console.log("Login Successful")
+        }
+        else{console.log("Invalid Credentials")}
+
+
+        // Task6
+        let num1 =Number(prompt("Enter your first number"));
+        let num2 =Number(prompt("Enter second number"));
+        let num3 =Number(prompt("Enter third number"));
+        let largest;
+        if(num1>=num2 && num1 >=num3){
+           console.log("largest = " + num1) ;
+        }
+         else if(num2 >=num1 && num2 >=num3){
+           console.log("largest = " + num2) ;
+        }
+        else{
+           console.log("largest = " + num3);
+        }
+
+        // sectionc
+     let _age = parseInt(prompt("Enter your age:"));
+        let hasLicense = prompt("Do you have a license? (yes/no)").toLowerCase() === "yes";
+     if(_age >=18 && hasLicense){
+        console.log("Allowed to drive")
+     }
+     else{
+        console.log("Not allowed to drive")
+     }
+
+   
+    </script>
+</body>
+</html>
